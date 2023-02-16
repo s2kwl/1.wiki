@@ -1,0 +1,8 @@
+[뉴스02](https://news02.iwinv.net/)
+[정수지 기상캐스터 KBS](https://news02.iwinv.net/free/34351?page=88)
+[윤소희 KAIST 과학고 출신](https://news02.iwinv.net/free/34350?page=88)
+[조예진 아나운서 8월의 역사 여름나기의 역사 YTN2](https://news02.iwinv.net/free/34349?page=88)
+[최아리 기상캐스터 MBC 뉴스데스크 끝에 20220803 오후8시45분](https://news02.iwinv.net/free/34348?page=88)
+[묵직 댄서 리정의 리사머니](https://news02.iwinv.net/free/34347?page=88)
+[오요안나 기상캐스터 20220715](https://news02.iwinv.net/free/34346?page=88)
+[●](https://news02.iwinv.net/free?page=87) ● [●](https://news02.iwinv.net/free?page=89) [●](https://news02.iwinv.net/free?page=90) [●](https://news02.iwinv.net/free?page=91)
